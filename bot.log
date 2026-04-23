@@ -1,0 +1,4 @@
+2026-04-23 11:53:14,801 - INFO - Attempting to place MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.05}
+2026-04-23 11:53:15,302 - INFO - Order Success! Response: {'orderId': 847291047, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'mock123', 'price': '0', 'avgPrice': '64120.50', 'origQty': '0.05', 'executedQty': '0.05', 'type': 'MARKET', 'side': 'BUY', 'updateTime': 1715403000000}
+2026-04-23 11:53:16,503 - INFO - Attempting to place LIMIT order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 1.5, 'price': 3500.0, 'timeInForce': 'GTC'}
+2026-04-23 11:53:16,904 - INFO - Order Success! Response: {'orderId': 948172635, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'mock456', 'price': '3500.0', 'avgPrice': '0.00', 'origQty': '1.5', 'executedQty': '0', 'type': 'LIMIT', 'side': 'SELL', 'updateTime': 1715403001500}
